@@ -1,0 +1,14 @@
+BABYSHOWERS HOM · Demo estática
+Descomprime el ZIP y abre index.html. Para publicar, conserva todas las rutas.
+La copia independiente Babyshowers-HOM.html reúne los recursos en un solo archivo. Descárgala y ábrela en tu navegador. El visor de Drive puede bloquear JavaScript.
+No se necesita instalar dependencias ni compilar.
+
+Antes de publicar
+1. Busca DATO DEMO — reemplazar en js/text.js, js/app.js e index.html. Verifica los datos comerciales, perfiles sociales y la dirección ficticia de Coyoacán. Confirma el pin de Google Maps. Sustituye las reseñas de muestra por testimonios autorizados.
+2. En js/text.js configura config.ga y config.pixel con los identificadores reales. Mientras estén vacíos no se cargan scripts de medición. Implementa el aviso de privacidad y el consentimiento aplicable antes de activar la medición. Contact indica intención, no confirma el envío.
+3. En index.html cambia og:image por la URL HTTPS absoluta de img/compartir.jpg.
+4. Prueba WhatsApp y llamadas con el número real +52 55 3114 8654. WhatsApp abre un borrador. El formulario no envía datos a un servidor propio.
+5. Los precios, límites y textos de los paquetes se editan en js/text.js. Mantén coherentes limits y las prestaciones inc0, inc1, inc2. El cotizador orienta según aforo y añade el evento elegido al mensaje.
+6. Para actualizar fotos, sustituye los WebP en img/. La portada 420 combina el póster ilustrado con un MP4 original de confeti y humo, sin música. Mamá, Kids y Vogue usan fotografías generadas de su propio tema.
+7. Para revisar la detección de idioma usa una ventana privada. Preferencias locales hom-lang y hom-theme. Sin geolocalización.
+8. El mapa, WhatsApp, las redes y la medición necesitan conexión a internet. Las fuentes van incluidas junto con sus licencias en css/.
