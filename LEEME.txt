@@ -1,14 +1,20 @@
-BABYSHOWERS HOM · Demo estática
-Descomprime el ZIP y abre index.html. Para publicar, conserva todas las rutas.
-La copia independiente Babyshowers-HOM.html reúne los recursos en un solo archivo. Descárgala y ábrela en tu navegador. El visor de Drive puede bloquear JavaScript.
-No se necesita instalar dependencias ni compilar.
+Baby Shower HOM · Hombre o Mujer
+Agencia de animación para baby showers y revelaciones
+
+Abre index.html después de extraer el ZIP. Para publicar sube el contenido conservando las rutas.
+La versión independiente Baby-Shower-HOM-3.1.html incluye los recursos en el propio archivo. Descárgala y ábrela con un navegador. La vista previa de Drive puede bloquear JavaScript.
+La carpeta de fuentes y archivos separados es la opción para publicar, porque solo carga los recursos del tema activo.
+El proyecto es HTML, CSS y JS sin compilación.
 
 Antes de publicar
-1. Busca DATO DEMO — reemplazar en js/text.js, js/app.js e index.html. Verifica los datos comerciales, perfiles sociales y la dirección ficticia de Coyoacán. Confirma el pin de Google Maps. Sustituye las reseñas de muestra por testimonios autorizados.
-2. En js/text.js configura config.ga y config.pixel con los identificadores reales. Mientras estén vacíos no se cargan scripts de medición. Implementa el aviso de privacidad y el consentimiento aplicable antes de activar la medición. Contact indica intención, no confirma el envío.
-3. En index.html cambia og:image por la URL HTTPS absoluta de img/compartir.jpg.
-4. Prueba WhatsApp y llamadas con el número real +52 55 3114 8654. WhatsApp abre un borrador. El formulario no envía datos a un servidor propio.
-5. Los precios, límites y textos de los paquetes se editan en js/text.js. Mantén coherentes limits y las prestaciones inc0, inc1, inc2. El cotizador orienta según aforo y añade el evento elegido al mensaje.
-6. Para actualizar fotos, sustituye los WebP en img/. La portada 420 combina el póster ilustrado con un MP4 original de confeti y humo, sin música. Mamá, Kids y Vogue usan fotografías generadas de su propio tema.
-7. Para revisar la detección de idioma usa una ventana privada. Preferencias locales hom-lang y hom-theme. Sin geolocalización.
-8. El mapa, WhatsApp, las redes y la medición necesitan conexión a internet. Las fuentes van incluidas junto con sus licencias en css/.
+1. Busca «DATO DEMO — reemplazar». Edita precios, redes, dirección, horarios, cobertura, paquetes y reseñas en js/text.js y nombres de muestra en js/app.js. El mapa toma su consulta de config.address. Verifica el pin y la dirección real. Las imágenes generadas son ilustrativas. Usa testimonios autorizados con sus fotos reales antes de retirar el aviso de demostración.
+2. Revisa config.ga y config.pixel en js/text.js. Los dos identificadores quedan en blanco. Activa la medición tras configurar los avisos y el consentimiento que correspondan. Contact solo mide intención de contacto.
+3. Cambia la ruta de og:image en index.html por la URL HTTPS absoluta de img/compartir.jpg. El favicon usa el mismo original que el encabezado.
+4. El formulario prepara un borrador de WhatsApp. No transmite el formulario a un servidor propio. Número real +52 55 3114 8654. Google Maps, WhatsApp y las redes necesitan internet.
+5. El cotizador usa limits para 30 y 70 invitados, hasta 200. Para revelación o cumpleaños se recomienda Premium como mínimo por el confeti o la piñata. Ajusta las reglas en estimate() si varían las prestaciones.
+6. Las preferencias se guardan con hom-lang y hom-theme-v3. Prueba la detección de idioma en una ventana privada. Con reducción de movimiento se presenta la imagen estática. Anime utiliza ilustraciones en todas las secciones.
+7. Recursos: logo oficial entregado por el cliente sin redibujar. Fotografías e ilustraciones generadas para la demo. Video comprimido sin audio, fuente Pexels, Video of a Gender Reveal, https://www.pexels.com/video/video-of-a-gender-reveal-6464585/ . Tipografías locales y licencias en css/.
+
+Catálogo 3.1 · Vibrante, Neón, Anime, Kids, Cine y Papel.
+Vibrante y Kids tienen sus propias fotografías, portadas y estilos. Kids sugiere Cumpleaños infantil en el formulario y cotizador cuando aún no se selecciona un evento. Los mensajes se editan en js/text.js, claves kidText y djText. El video se descarga solo al abrir Cine en el proyecto separado, con pausa manual y póster de respaldo. La reproducción automática puede depender del dispositivo. Papel incluye un fondo flotante y nubes que se mueven por separado. Vibrante, Neón y Papel tienen parallax. El color de la barra del navegador depende de su compatibilidad con theme-color.
+Para ordenar los eventos cambia únicamente order en js/text.js. Los índices originales son 0 Baby shower, 1 Revelación, 2 Cumpleaños, 3 Bautizo y 4 Despedida. La traducción, los selectores, las tarjetas, las imágenes y los enlaces usan ese orden.
